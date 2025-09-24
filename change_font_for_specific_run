@@ -1,0 +1,6 @@
+# Assuming a paragraph with multiple runs
+paragraph = text_frame.paragraphs[0]
+run = paragraph.add_run()
+run.text = "This text has a different font."
+run.font.name = 'Times New Roman'
+run.font.size = Pt(18)
